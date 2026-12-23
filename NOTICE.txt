@@ -1,0 +1,21 @@
+Tilawah Guide: third-party notices
+==================================
+
+Quran text
+----------
+The Quran text in assets/quran_ref.db (surahs 1, 55 and 114) is the Uthmani
+(minimal) text of the Tanzil Project, https://tanzil.net
+Copyright (C) 2007-2025 Tanzil Project. License: Creative Commons Attribution 3.0.
+The text is used unchanged (it is only split into words at the spaces), and
+the application checks it against a stored SHA-256 checksum at every start.
+The file data_source/quranenc_uthmani_subset.json (The Noble Qur'an
+Encyclopedia, quranenc.com) is used only to cross-check the text when the
+database is built.
+
+Software
+--------
+Whisper (OpenAI, MIT), faster-whisper (MIT), CTranslate2 (MIT), sounddevice
+(MIT), PortAudio (MIT-style), numpy (BSD), SQLite (public domain).
+PyQt6 is licensed under GPLv3 or a commercial licence from Riverbank
+Computing. If you distribute this application beyond coursework, check that
+licence (PySide6, under LGPL, is a drop-in alternative).

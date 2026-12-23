@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+models/*
+!models/.gitkeep
+*.log
+*.pptx
+*.docx
+tools/make_presentation.py
+tools/make_report.py
